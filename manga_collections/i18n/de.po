@@ -1,0 +1,174 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Collections and reading lists\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "A collection you can't see"
+msgstr "Eine Sammlung, die Sie nicht sehen können"
+
+msgid "Add to a collection"
+msgstr "Zu einer Sammlung hinzufügen"
+
+msgid "Add to a collection…"
+msgstr "Zu einer Sammlung hinzufügen…"
+
+msgid "Add to a reading list"
+msgstr "Zu einer Leseliste hinzufügen"
+
+msgid "Add {book} to a reading list"
+msgstr "{book} zu einer Leseliste hinzufügen"
+
+msgid "Added to {name}"
+msgstr "Zu {name} hinzugefügt"
+
+msgid "Adds a Collections page, a Collections button to the library and the series page, and an Add to reading list button to each book"
+msgstr "Fügt eine Seite „Sammlungen“ hinzu, einen Sammlungen-Knopf in der Bibliothek und auf der Serienseite und bei jedem Buch einen Knopf zum Hinzufügen zu einer Leseliste"
+
+msgid "All series"
+msgstr "Alle Serien"
+
+msgid "Collection: {name}"
+msgstr "Sammlung: {name}"
+
+msgid "Collections"
+msgstr "Sammlungen"
+
+msgid "Collections and reading lists"
+msgstr "Sammlungen und Leselisten"
+
+msgid "Collections group series by hand; open one to see it like the library. Reading lists keep books from any series in the order to read them, and the reader goes on to the next book in the list. Shared ones everyone can see, but only you can change."
+msgstr "Sammlungen fassen Serien von Hand zusammen; öffnen Sie eine, um sie wie die Bibliothek zu sehen. Leselisten halten Bücher aus beliebigen Serien in der Reihenfolge, in der sie gelesen werden, und der Reader macht mit dem nächsten Buch der Liste weiter. Geteilte sehen alle, ändern können sie nur Sie."
+
+msgid "Collections: series grouped by hand, and reading lists of books in the order to read them"
+msgstr "Sammlungen: von Hand gruppierte Serien und Leselisten mit Büchern in der Reihenfolge, in der man sie liest"
+
+msgid "Cover"
+msgstr "Cover"
+
+msgid "Delete"
+msgstr "Löschen"
+
+msgid "Delete {name}"
+msgstr "{name} löschen"
+
+msgid "Delete {name}?"
+msgstr "{name} löschen?"
+
+msgid "Done"
+msgstr "Fertig"
+
+msgid "Give the list a name"
+msgstr "Geben Sie der Liste einen Namen"
+
+msgid "Group series by hand into collections, and make reading lists of books from any series in the order to read them; the reader goes on to the list's next book. Yours, or shared with everyone."
+msgstr "Fassen Sie Serien von Hand zu Sammlungen zusammen und machen Sie Leselisten mit Büchern aus beliebigen Serien in der Lesereihenfolge; der Reader macht mit dem nächsten Buch der Liste weiter. Für Sie oder mit allen geteilt."
+
+msgid "In the library: pick a collection to see only its series"
+msgstr "In der Bibliothek: eine Sammlung wählen, um nur ihre Serien zu sehen"
+
+msgid "Keeps your collections and reading lists in MangaVibe's database; connects to nothing"
+msgstr "Speichert Ihre Sammlungen und Leselisten in der Datenbank von MangaVibe; verbindet sich mit nichts"
+
+msgid "Loading…"
+msgstr "Wird geladen…"
+
+msgid "Made {name}"
+msgstr "{name} erstellt"
+
+msgid "Make it"
+msgstr "Erstellen"
+
+msgid "Move {book} down"
+msgstr "{book} nach unten"
+
+msgid "Move {book} up"
+msgstr "{book} nach oben"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "New collection"
+msgstr "Neue Sammlung"
+
+msgid "New reading list"
+msgstr "Neue Leseliste"
+
+msgid "No books in it yet."
+msgstr "Noch keine Bücher darin."
+
+msgid "No collections yet. Add series to one from a series page, or make one on the Collections page."
+msgstr "Noch keine Sammlungen. Fügen Sie auf einer Serienseite eine Serie hinzu oder erstellen Sie eine auf der Seite Sammlungen."
+
+msgid "No such list"
+msgstr "Diese Liste gibt es nicht"
+
+msgid "None yet. On a series page, the list button next to a book (in the list view) puts it on one."
+msgstr "Noch keine. Auf einer Serienseite setzt der Listen-Knopf neben einem Buch (in der Listenansicht) es auf eine."
+
+msgid "None yet. The Collections button on a series page adds the series to one."
+msgstr "Noch keine. Der Sammlungen-Knopf auf einer Serienseite fügt die Serie einer hinzu."
+
+msgid "Not started"
+msgstr "Nicht begonnen"
+
+msgid "On a series' page: add it to a collection"
+msgstr "Auf der Seite einer Serie: sie zu einer Sammlung hinzufügen"
+
+msgid "Only the person who made this list can change it"
+msgstr "Nur die Person, die diese Liste erstellt hat, kann sie ändern"
+
+msgid "Page {page} of {pages}"
+msgstr "Seite {page} von {pages}"
+
+msgid "Read"
+msgstr "Gelesen"
+
+msgid "Read next: {book}"
+msgstr "Als Nächstes: {book}"
+
+msgid "Reading lists"
+msgstr "Leselisten"
+
+msgid "Rename"
+msgstr "Umbenennen"
+
+msgid "Rename {name}"
+msgstr "{name} umbenennen"
+
+msgid "Shared"
+msgstr "Geteilt"
+
+msgid "Show a collection"
+msgstr "Eine Sammlung zeigen"
+
+msgid "Take {book} off the list"
+msgstr "{book} von der Liste nehmen"
+
+msgid "The collection goes; its series stay in your library."
+msgstr "Die Sammlung wird gelöscht; ihre Serien bleiben in Ihrer Bibliothek."
+
+msgid "The reading list goes; the books stay in your library."
+msgstr "Die Leseliste wird gelöscht; die Bücher bleiben in Ihrer Bibliothek."
+
+msgid "the reading list {name}"
+msgstr "der Leseliste {name}"
+
+msgid "Try again"
+msgstr "Erneut versuchen"
+
+msgid "Use this series' poster as the collection's cover"
+msgstr "Das Poster dieser Serie als Cover der Sammlung verwenden"
+
+msgid "{n} book"
+msgid_plural "{n} books"
+msgstr[0] "{n} Buch"
+msgstr[1] "{n} Bücher"
+
+msgid "{n} series"
+msgid_plural "{n} series"
+msgstr[0] "{n} Serie"
+msgstr[1] "{n} Serien"

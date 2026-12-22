@@ -1,0 +1,174 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Collections and reading lists\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "A collection you can't see"
+msgstr "Колекция, която не можете да видите"
+
+msgid "Add to a collection"
+msgstr "Добавяне в колекция"
+
+msgid "Add to a collection…"
+msgstr "Добавяне в колекция…"
+
+msgid "Add to a reading list"
+msgstr "Добавяне в списък за четене"
+
+msgid "Add {book} to a reading list"
+msgstr "Добавяне на {book} в списък за четене"
+
+msgid "Added to {name}"
+msgstr "Добавено в {name}"
+
+msgid "Adds a Collections page, a Collections button to the library and the series page, and an Add to reading list button to each book"
+msgstr "Добавя страница „Колекции“, бутон „Колекции“ в библиотеката и на страницата на поредицата и бутон за добавяне в списък за четене на всяка книга"
+
+msgid "All series"
+msgstr "Всички поредици"
+
+msgid "Collection: {name}"
+msgstr "Колекция: {name}"
+
+msgid "Collections"
+msgstr "Колекции"
+
+msgid "Collections and reading lists"
+msgstr "Колекции и списъци за четене"
+
+msgid "Collections group series by hand; open one to see it like the library. Reading lists keep books from any series in the order to read them, and the reader goes on to the next book in the list. Shared ones everyone can see, but only you can change."
+msgstr "Колекциите събират поредици ръчно; отворете една, за да я видите като библиотеката. Списъците за четене пазят книги от всякакви поредици в реда, в който да се четат, а четецът продължава със следващата книга от списъка. Споделените ги виждат всички, но само вие можете да ги променяте."
+
+msgid "Collections: series grouped by hand, and reading lists of books in the order to read them"
+msgstr "Колекции: серии, групирани ръчно, и списъци за четене с книги в реда, в който да се четат"
+
+msgid "Cover"
+msgstr "Корица"
+
+msgid "Delete"
+msgstr "Изтрий"
+
+msgid "Delete {name}"
+msgstr "Изтрий {name}"
+
+msgid "Delete {name}?"
+msgstr "Да се изтрие ли {name}?"
+
+msgid "Done"
+msgstr "Готово"
+
+msgid "Give the list a name"
+msgstr "Дайте име на списъка"
+
+msgid "Group series by hand into collections, and make reading lists of books from any series in the order to read them; the reader goes on to the list's next book. Yours, or shared with everyone."
+msgstr "Събирайте поредици ръчно в колекции и правете списъци за четене с книги от всякакви поредици в реда, в който да се четат; четецът продължава със следващата книга от списъка. Ваши или споделени с всички."
+
+msgid "In the library: pick a collection to see only its series"
+msgstr "В библиотеката: изберете колекция, за да виждате само нейните серии"
+
+msgid "Keeps your collections and reading lists in MangaVibe's database; connects to nothing"
+msgstr "Пази колекциите и списъците ви за четене в базата данни на MangaVibe; не се свързва с нищо"
+
+msgid "Loading…"
+msgstr "Зареждане…"
+
+msgid "Made {name}"
+msgstr "Създадено: {name}"
+
+msgid "Make it"
+msgstr "Създаване"
+
+msgid "Move {book} down"
+msgstr "{book} надолу"
+
+msgid "Move {book} up"
+msgstr "{book} нагоре"
+
+msgid "Name"
+msgstr "Име"
+
+msgid "New collection"
+msgstr "Нова колекция"
+
+msgid "New reading list"
+msgstr "Нов списък за четене"
+
+msgid "No books in it yet."
+msgstr "Още няма книги в него."
+
+msgid "No collections yet. Add series to one from a series page, or make one on the Collections page."
+msgstr "Още няма колекции. Добавете поредица в колекция от страницата ѝ или направете колекция в страницата Колекции."
+
+msgid "No such list"
+msgstr "Няма такъв списък"
+
+msgid "None yet. On a series page, the list button next to a book (in the list view) puts it on one."
+msgstr "Още няма. На страницата на поредица бутонът със списък до книга (в изгледа като списък) я добавя в такъв."
+
+msgid "None yet. The Collections button on a series page adds the series to one."
+msgstr "Още няма. Бутонът „Колекции“ на страницата на поредица я добавя в колекция."
+
+msgid "Not started"
+msgstr "Не е започната"
+
+msgid "On a series' page: add it to a collection"
+msgstr "На страницата на серия: добавете я към колекция"
+
+msgid "Only the person who made this list can change it"
+msgstr "Само човекът, направил този списък, може да го променя"
+
+msgid "Page {page} of {pages}"
+msgstr "Страница {page} от {pages}"
+
+msgid "Read"
+msgstr "Прочетена"
+
+msgid "Read next: {book}"
+msgstr "Следва: {book}"
+
+msgid "Reading lists"
+msgstr "Списъци за четене"
+
+msgid "Rename"
+msgstr "Преименуване"
+
+msgid "Rename {name}"
+msgstr "Преименуване на {name}"
+
+msgid "Shared"
+msgstr "Споделен"
+
+msgid "Show a collection"
+msgstr "Показване на колекция"
+
+msgid "Take {book} off the list"
+msgstr "Махане на {book} от списъка"
+
+msgid "The collection goes; its series stay in your library."
+msgstr "Колекцията се изтрива; поредиците ѝ остават в библиотеката ви."
+
+msgid "The reading list goes; the books stay in your library."
+msgstr "Списъкът за четене се изтрива; книгите остават в библиотеката ви."
+
+msgid "the reading list {name}"
+msgstr "списъка за четене {name}"
+
+msgid "Try again"
+msgstr "Опитай отново"
+
+msgid "Use this series' poster as the collection's cover"
+msgstr "Плакатът на тази поредица като корица на колекцията"
+
+msgid "{n} book"
+msgid_plural "{n} books"
+msgstr[0] "{n} книга"
+msgstr[1] "{n} книги"
+
+msgid "{n} series"
+msgid_plural "{n} series"
+msgstr[0] "{n} поредица"
+msgstr[1] "{n} поредици"

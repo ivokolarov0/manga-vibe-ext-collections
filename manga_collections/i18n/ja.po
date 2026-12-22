@@ -1,0 +1,172 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Collections and reading lists\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "A collection you can't see"
+msgstr "見ることのできないコレクション"
+
+msgid "Add to a collection"
+msgstr "コレクションに追加"
+
+msgid "Add to a collection…"
+msgstr "コレクションに追加…"
+
+msgid "Add to a reading list"
+msgstr "リーディングリストに追加"
+
+msgid "Add {book} to a reading list"
+msgstr "{book} をリーディングリストに追加"
+
+msgid "Added to {name}"
+msgstr "{name} に追加しました"
+
+msgid "Adds a Collections page, a Collections button to the library and the series page, and an Add to reading list button to each book"
+msgstr "コレクションページ、ライブラリとシリーズページのコレクションボタン、各本のリーディングリスト追加ボタンを追加します"
+
+msgid "All series"
+msgstr "すべてのシリーズ"
+
+msgid "Collection: {name}"
+msgstr "コレクション：{name}"
+
+msgid "Collections"
+msgstr "コレクション"
+
+msgid "Collections and reading lists"
+msgstr "コレクションとリーディングリスト"
+
+msgid "Collections group series by hand; open one to see it like the library. Reading lists keep books from any series in the order to read them, and the reader goes on to the next book in the list. Shared ones everyone can see, but only you can change."
+msgstr "コレクションはシリーズを手動でまとめたものです。開くとライブラリのように表示されます。リーディングリストはどのシリーズの本でも読む順に並べ、リーダーはリストの次の本へ進みます。共有したものは全員が見られますが、変更できるのはあなただけです。"
+
+msgid "Collections: series grouped by hand, and reading lists of books in the order to read them"
+msgstr "コレクション：手でまとめたシリーズと、読む順に本を並べた読書リスト"
+
+msgid "Cover"
+msgstr "表紙"
+
+msgid "Delete"
+msgstr "削除"
+
+msgid "Delete {name}"
+msgstr "{name} を削除"
+
+msgid "Delete {name}?"
+msgstr "{name} を削除しますか？"
+
+msgid "Done"
+msgstr "完了"
+
+msgid "Give the list a name"
+msgstr "リストに名前を付けてください"
+
+msgid "Group series by hand into collections, and make reading lists of books from any series in the order to read them; the reader goes on to the list's next book. Yours, or shared with everyone."
+msgstr "シリーズを手動でコレクションにまとめたり、どのシリーズの本でも読む順に並べたリーディングリストを作ったりできます。リーダーはリストの次の本へ進みます。自分用にも、全員と共有にもできます。"
+
+msgid "In the library: pick a collection to see only its series"
+msgstr "ライブラリで：コレクションを選んでそのシリーズだけを表示"
+
+msgid "Keeps your collections and reading lists in MangaVibe's database; connects to nothing"
+msgstr "コレクションとリーディングリストを MangaVibe のデータベースに保存します。外部には接続しません"
+
+msgid "Loading…"
+msgstr "読み込み中…"
+
+msgid "Made {name}"
+msgstr "{name} を作成しました"
+
+msgid "Make it"
+msgstr "作成"
+
+msgid "Move {book} down"
+msgstr "{book} を下へ"
+
+msgid "Move {book} up"
+msgstr "{book} を上へ"
+
+msgid "Name"
+msgstr "名前"
+
+msgid "New collection"
+msgstr "新しいコレクション"
+
+msgid "New reading list"
+msgstr "新しいリーディングリスト"
+
+msgid "No books in it yet."
+msgstr "まだ本がありません。"
+
+msgid "No collections yet. Add series to one from a series page, or make one on the Collections page."
+msgstr "まだコレクションがありません。シリーズページから追加するか、コレクションページで作成してください。"
+
+msgid "No such list"
+msgstr "そのリストはありません"
+
+msgid "None yet. On a series page, the list button next to a book (in the list view) puts it on one."
+msgstr "まだありません。シリーズページ（リスト表示）の本の横にあるリストボタンで追加できます。"
+
+msgid "None yet. The Collections button on a series page adds the series to one."
+msgstr "まだありません。シリーズページのコレクションボタンでシリーズを追加できます。"
+
+msgid "Not started"
+msgstr "未読"
+
+msgid "On a series' page: add it to a collection"
+msgstr "シリーズのページで：コレクションに追加"
+
+msgid "Only the person who made this list can change it"
+msgstr "このリストを変更できるのは作成した人だけです"
+
+msgid "Page {page} of {pages}"
+msgstr "{pages} ページ中 {page} ページ"
+
+msgid "Read"
+msgstr "既読"
+
+msgid "Read next: {book}"
+msgstr "次に読む：{book}"
+
+msgid "Reading lists"
+msgstr "リーディングリスト"
+
+msgid "Rename"
+msgstr "名前を変更"
+
+msgid "Rename {name}"
+msgstr "{name} の名前を変更"
+
+msgid "Shared"
+msgstr "共有"
+
+msgid "Show a collection"
+msgstr "コレクションを表示"
+
+msgid "Take {book} off the list"
+msgstr "{book} をリストから外す"
+
+msgid "The collection goes; its series stay in your library."
+msgstr "コレクションは削除されますが、シリーズはライブラリに残ります。"
+
+msgid "The reading list goes; the books stay in your library."
+msgstr "リーディングリストは削除されますが、本はライブラリに残ります。"
+
+msgid "the reading list {name}"
+msgstr "リーディングリスト「{name}」"
+
+msgid "Try again"
+msgstr "再試行"
+
+msgid "Use this series' poster as the collection's cover"
+msgstr "このシリーズのポスターをコレクションの表紙にする"
+
+msgid "{n} book"
+msgid_plural "{n} books"
+msgstr[0] "{n} 冊"
+
+msgid "{n} series"
+msgid_plural "{n} series"
+msgstr[0] "{n} シリーズ"
