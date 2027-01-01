@@ -81,6 +81,20 @@ def forget_user(db: Session, user_id: int) -> None:
     db.execute(delete(lists).where(lists.c.user_id == user_id))
 
 
+def merge_series(db: Session, old: int, new: int) -> None:
+    """The series `old` became part of `new` (on_series_merged): the collections with it have `new` in its place, once,
+    and show its poster. Nothing to do before the plugin first ran. Not committed."""
+    if not has_table(db, items.name):
+        return
+    with_new = {cid for (cid,) in db.execute(select(It.collection_id).where(It.series_id == new))}
+    for item, cid in db.execute(select(It.id, It.collection_id).where(It.series_id == old)).all():
+        if cid in with_new:
+            db.execute(delete(items).where(It.id == item))
+        else:
+            db.execute(update(items).where(It.id == item).values(series_id=new))
+    db.execute(update(lists).where(L.cover_series_id == old).values(cover_series_id=new))
+
+
 def visible(user_id: int) -> ColumnElement[bool]:
     """The lists someone sees: their own and the shared ones."""
     return or_(L.user_id == user_id, L.shared.is_(True))
