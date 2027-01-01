@@ -321,7 +321,7 @@ class Collections(Plugin):
     id = ID
     category = "library"
     name = "Collections and reading lists"
-    version = "1.0.0"  # a release tagged v<version> is offered as an update (see README)
+    version = "1.0.1"  # a release tagged v<version> is offered as an update (see README)
     repo = "ivokolarov0/manga-vibe-ext-collections"
     description = (
         "Group series by hand into collections, and make reading lists of books from any series in "
@@ -370,6 +370,9 @@ class Collections(Plugin):
 
     def on_user_removed(self, ctx: Context, user_id: int, /) -> None:
         store.forget_user(ctx.db, user_id)
+
+    def on_series_merged(self, ctx: Context, series: Series, into: Series, /) -> None:
+        store.merge_series(ctx.db, series.id, into.id)
 
     def series_filter(self, ctx: Context, request: Request, /) -> list[ColumnElement[bool]]:
         """?collection=<id> on a list (the library): only that collection's series. A list the person may

@@ -108,6 +108,29 @@ def test_a_reading_list_goes_on_in_its_own_order(client):
         clean()
 
 
+def test_series_put_in_one_folder_stay_in_their_collections(client):
+    """The one that's left takes the other's place, and is in no collection twice."""
+    from app.models import Series
+    from app.plugins import manager
+
+    clean()
+    with SessionLocal() as db:
+        gone, stays, other = db.query(Series).limit(3)
+        one = store.create(db, 1, "collection", "Only the one that goes")
+        both = store.create(db, 1, "collection", "Both")
+        store.add(db, one, "collection", [gone.id, other.id])
+        store.add(db, both, "collection", [stays.id, gone.id])
+        store.change(db, one, cover_series_id=gone.id)
+        db.commit()
+        manager.series_merged(db, gone, stays)
+        db.commit()
+        assert [e.series_id for e in store.entries(db, one)] == [stays.id, other.id]
+        assert [e.series_id for e in store.entries(db, both)] == [stays.id]
+        row = store.get(db, one)
+        assert row is not None and row.cover_series_id == stays.id
+    clean()
+
+
 def test_a_removed_account_takes_its_lists(client):
     from app import users
 
